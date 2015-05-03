@@ -1,3 +1,3 @@
 # Telemetry
-We use Google Analytics. 
+Uses Google Analytics. 
 Tracking ID: UA-62541270-1
